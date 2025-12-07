@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazrat Usman - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">Usman</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Hamburger Menu -->
+        <div class="menu-icon" onclick="toggleMenu()">
+            ☰
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Hazrat Usman</h1>
+        <p>Frontend Developer | Web Designer | Student</p>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container">
+        <img src="my pic.jpg" alt="Profile Photo">
+
+        <div class="bio">
+            <h2>About Me</h2>
+            <p>
+                Hi! I am Hazrat Usman, a beginner web developer learning HTML, CSS, and JavaScript.
+                I enjoy building clean and modern web pages and improving my coding skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJECT SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>Basic website layout built using HTML & CSS.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>A simple calculator created using JavaScript.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>Responsive portfolio website using Flexbox.</p>
+                <button>View Project</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Hazrat Usman • All Rights Reserved</p>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>

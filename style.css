@@ -1,0 +1,251 @@
+/* -------------------------
+   GLOBAL RESET + FONTS
+--------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0e0e0e;
+    color: #e4e4e4;
+}
+
+/* -------------------------
+   NAVBAR (GLASS)
+--------------------------*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: #e4e4e4;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* MENU ICON (MOBILE) */
+.menu-icon {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: white;
+}
+
+/* -------------------------
+   HEADER
+--------------------------*/
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format') center/cover;
+    color: white;
+    position: relative;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+}
+
+header h1, header p {
+    position: relative;
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* -------------------------
+   ABOUT SECTION
+--------------------------*/
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+.container img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    border: 5px solid #00eaff;
+    box-shadow: 0 0 20px #00eaff;
+}
+
+.bio h2 {
+    font-size: 30px;
+    color: #00eaff;
+}
+
+.bio p {
+    margin-top: 10px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* -------------------------
+   PROJECTS
+--------------------------*/
+#projects {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: white;
+    transition: 0.4s;
+    box-shadow: 0 0 8px rgba(0,0,0,0.5);
+}
+
+.project-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 20px #00eaff;
+}
+
+.project-card button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    background: #00eaff;
+    color: #000;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card button:hover {
+    background: #00bbd4;
+}
+
+/* -------------------------
+   CONTACT FORM
+--------------------------*/
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+form {
+    margin: auto;
+    max-width: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #00eaff;
+}
+
+button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #00eaff;
+    color: #000;
+    font-size: 17px;
+}
+
+button:hover {
+    background: #00bbd4;
+}
+
+/* -------------------------
+   FOOTER
+--------------------------*/
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* -------------------------
+   MOBILE RESPONSIVE
+--------------------------*/
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        padding: 20px;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 160px;
+        border-radius: 10px;
+        border: 1px solid #00eaff;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
